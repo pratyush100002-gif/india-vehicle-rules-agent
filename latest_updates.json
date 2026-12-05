@@ -1,45 +1,29 @@
 {
-  "checked_at": "2026-12-04T20:00:05.629831+00:00",
+  "checked_at": "2026-12-05T04:59:07.988624+00:00",
   "new_updates": [
     {
-      "title": "VAHAN 4.0 (Citizen Services) ~SP-MORTH-WS03~175~8001 (Build Version:202612021933) - Parivahan",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY01fM1dkVVRBV05IcS1ZUW9DZmZqeGJmU3V1aHMyRGIxeDVfU3NFVWctb2hRemhqUU9hMVZOX2taR0pKUzRiYUY5dGMtMmJiRElDRlo0UUZoTkwxSXZaTlhZa2hvd2NGanFaaUlqbjlVcHczc19hMnJpMmgwbXNlUVJqU0J6SzJpeUd2R1l3NWptV0xjMlYwNHE5T0tnLU95OGZualVrWE9DbmtsNlVublktV2pkSERXUUJWeFNrN19FbWdoQzRPaHROX280dHd0QTc3RERZTQ?oc=5",
-      "published": "Mon, 20 Sep 2021 19:08:33 GMT",
+      "title": "Ministry of Road Transport & Highways, Government Of India - MoRTH",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QbkYyUG9Lb29zZUFSUVBOV2xtZ0F2OVpUUFRLbjF4SFVrQzhRTW5Kci1JOVZmLU8yaE0wa2MwWTdhbklvMThXemNhSEtPN2FRY0cyR0xZMTBDblRxLTIzM3N6WmpSWG8?oc=5",
+      "published": "Tue, 24 Mar 2026 17:41:52 GMT",
+      "source": "MoRTH",
+      "id": "f4def5176af6142838095f117b0c9af4e14cf6322849497801793cd68c4c7d22",
+      "found_at": "2026-12-05T04:59:04.604100+00:00"
+    },
+    {
+      "title": "Ministry of Road Transport and Highways (MoRTH) - MoRTH",
+      "link": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE1jRkYyVHZHV3dRU0o0RzJ1VDRia1otYUhyX1BocGlBX25LU0ZGMlNrSVFYR0o3X1VZ?oc=5",
+      "published": "Tue, 17 Sep 2019 15:23:31 GMT",
+      "source": "MoRTH",
+      "id": "41cc90993a4478db953e4014fa0569ed43b3a9598610f023effe461cfb2817c8",
+      "found_at": "2026-12-05T04:59:04.604131+00:00"
+    },
+    {
+      "title": "VAHAN 4.0 (Citizen Services) ~SP-MORTH-WS03~175~8015 (Build Version:202612021933) - Parivahan",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnBUdzJjNEREN2pQR1RKbjRnd3FHYzRXcHpKX2RWRFUxWTQybm1aRlM2c2tOMllNUzhkYkgwdy10dzAtdlY3R0JVSmJ1MnFVOHRIRFluRGd0MVZpWWhQS0lhWG1PQy03Ukt0OHJHQzVrYWdmTXYyNUZPNlZ1WW12RzJMaklVYlM0aFJqeVNoU0VxbHQ0MTlPSW5TbkVDaHRPaE16VE53M3pVVHpMcTdhbjRKeWUtVU93ZUFaNVh1WkdWSTY5U182M2F6Rk96UUlHdlNhVjJXNA?oc=5",
+      "published": "Tue, 29 Apr 2025 03:39:38 GMT",
       "source": "Parivahan",
-      "id": "fae3cb10e082f033f7815f5a3f4a885e47138dc7c245236739e4d6e0b91ce481",
-      "found_at": "2026-12-04T20:00:03.220687+00:00"
-    },
-    {
-      "title": "MoRTH introduces new BH series vehicle registration facility - evo India",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQbzVlbUxPY2poTzhFc21wM1pXSEF2aTdBQmNGVkRjcWNsMi0wT0R1NHZFZm1SVEFvREpVRWdOaXIyZkRBei14aXBGMmlLenBrZGEtVWxaZ1VvbHlXeVNhQzZKUWExQXhFcDhHM3h0U1hIY3lZX0tNWGVnUQ?oc=5",
-      "published": "Tue, 31 Aug 2021 07:00:00 GMT",
-      "source": "evo India",
-      "id": "c7c51c3958f76f00c7edfd8769eb50530ec3467ea814cd4d49eb4511dbaccce0",
-      "found_at": "2026-12-04T20:00:04.177786+00:00"
-    },
-    {
-      "title": "Relief for autorickshaws, taxis, bus operators and truck transporters as Maharashtra RTO eases five-chall - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTDNfbXZ0Q2doajRpaGY2OEJWLWJIQ2NmT2hMblA0WTFyLWl6eklSNkVKdlc3Z04zV2Y3alh4UVluMENyTndoOTl5NjNLSkQxZHNQUW9hN3lraTB2V0lGS3VMQ2tjM2xndVFvM3Z1UWdwN0RZUnVVZ1FSOGN6bF9CUXpUaFI1UDNYeGtqTjhmR2pFTXRpajBGSzZGamJkY2ppb09rX0VxSTh0UlI3S0VDYTcxZTZXS0ZOVDJuSENQdURycDJaelE5NFo5OXR5YjU1X3pWbFVjWXVwSDBhcUsxZ0xIUmlDR01rU0M3elgzbXJmbkJIc1ZfdE94cC1TZG1zemZwOGljamZ5aVotM2lBYWVhRWtYR1RNTFMtV1hPUm1EeU0wMkxCczNXcXNJeTlQMFpiQlFn0gG7AkFVX3lxTFBjSTRoaGlLbTd1YmlWcjZjTTdEMXpaVmwzTEh2MnlucG9qV3hvd1YxcDhILXA5M2lUN3NOZjlRSXFqT2hPdGE4QlBEcUR6Mkt2bzhzQ2ZJc2Rid2pmaWNuM0JlVHpYbENGZ1VwRWNUM0lhSDhncTVZaW56LV90RDRuZDUxV2g2bkg2QklNUk8wYkVuTkpTZkpuVzd3MHV5S2dMQnJVYmFsdnVJRVhtd1RUb3dyZGFWdHJPWEhhR3ZmRzZKTklzNk9QT3VGZ04tUDhfaGt1RGtBU3l2Xzh2aU9xX0pHQkYxZl9tcmtkN2lIbVpZMXN2dXliRWtEZVdabTJrZWZIRmV1Mkk2cEV0REVRQUMwcnRCdFN2ajBqZnBzQVcwTDRWUmN3eEtGUHhZUVZiMGFiMzlmUWktOA?oc=5",
-      "published": "Fri, 04 Dec 2026 17:36:00 GMT",
-      "source": "The Times of India",
-      "id": "42a6643104c2f9ae6895e66df42edceed5b26ff84d33ac5c323d8c5e026185cd",
-      "found_at": "2026-12-04T20:00:04.654480+00:00"
-    },
-    {
-      "title": "Zee Business. . Toll Tax Update: अब बिना रुके कटेगा Toll! जानिए MLFF Toll System, FASTag और ANPR कैसे करेंगे काम \n\n#ZeeBusiness #toll  #meenusharma #TollPlaza \n\nndia is moving towards a Barrier-Free Toll Collection System with the introduction of the Multi-Lane Free Flow (MLFF) Toll System on the Delhi-Jaipur section of NH-48. Introduced by the National Highways Authority of India (NHAI), this advanced tolling technology allows vehicles to pass through toll plazas without stopping. Instead of barriers, the system uses FASTag and Automatic Number Plate Recognition (ANPR) cameras to identify vehicles and automatically deduct toll charges in real time. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPOENET2F1V0MxOTBNRnlrSXpuMXA3YjZVOXAtYzZCMms2d0hWOUlvLTduMF9ZS2RNaFktbzVwYWNyajM2TXFBMmZwWHllVjk0R0pYYV9iRjc4THp6eTU1SmRQaE5KRUota0hBWVh2eWhjRGJIbEpZZTVNckdrT0NQNUpzb3lheXlmVVMyVlJBUEhjRC1pQWVuVVBvWjJnMFRoSS1PbzVQZ3d1LVlGR3VFaS1QOVBQV19XY25iSnBnNC05QjJBVWRJdnpvdmd4R0xJeXV6UjVDYVFMYUtFdjIxLTQ3UjhRVWR6eVVydnZ5Q2Q2WDBFMVBkNFZJQzAxY3hhUlVvR0kyMTQwZGZwYmdZcnRsTDl1NlBmSVJfS0Z5X0UzeE9hVkxLcXdfeW5jZFVkTmhPUnAxRkt1aVkzNWJ1dUgzejFuLVlhNXl3bnVQZkp3R0JYVV9xcF9xUmlKX1VSaDdJeWREY0tPd1UtZndIbmJZSWZCZWtkdWJJcHMtamtsOWQ4djBCRFk1alVMU1VlSmk1MUxOUTJxbGJUa3hOYTNfTmNyT0NJX0JTLUhXZS1tdEtpcVJhMjRiSmdyOE9rX2tMWjN4ZzRGTHVSbVJXRFBuM3dqaUg4SXhVV01SQ05BUQ?oc=5",
-      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
-      "source": "Facebook",
-      "id": "5b539279396fce0fcca3bd8c5ce25fe81e6801ed6f3ef18d8543c6c21ee06508",
-      "found_at": "2026-12-04T20:00:04.946448+00:00"
-    },
-    {
-      "title": "Govt extends validity of vehicle documents till June 30, 2021 - ET Auto",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTnVlSkJBWmtLNWlCaDZIa2p5Rk5qUzRVRFE2X1lXTHp0aUhaZ0lRQmQ4SW5NVTFUb2NMSTdORmhfeDBDeTMxdmNOWVMxLTAtcXdIQjF4VFlnUUFoTmlXdTk2MVpXb3M1Zy1TcjR1WHFzR2k4QXVrRmtNNG4yNDZmWjU2OFNMTEF2YWlNbktMS0FwTUk2aXlaMGRUZHB4VFk0SGlaRVkzY2NqUlI0b1hTSWw3c19GdmJjajhJeGpzN1AwcUnSAcgBQVVfeXFMUDNiNlZZODhnWkJQd1lxc0RvYTFEVFpHc0JnclBaX1FFd3NkeDNNY0tuWFU2QnVOODVjWjBxcndvYzhqMDJuSUJQUWJLSDA2WE9RcjF0V3hsci1kanhmV2RjSGp3cmdaZHVfWmpwSFVvYW1uQ1RpRzdBV1hJZ3JGRGx4Zzg1NnhMZTdTRjlySnNLWWtnOFdqZlBmaXNXRzRtcUM0aUFVSGlVVFhHd0FkMTA2NHlBWHBVSnBINlFVSV9ZUDFzbFotLTg?oc=5",
-      "published": "Fri, 26 Mar 2021 07:00:00 GMT",
-      "source": "ET Auto",
-      "id": "bb447bc42229f812aaee8ede0a289b3d25150745f2b0c9f100e026814e069eac",
-      "found_at": "2026-12-04T20:00:05.313655+00:00"
+      "id": "94141e1e2016ab46affcf60d1e86f4314c3c85e404d965e979ddcedbb205c579",
+      "found_at": "2026-12-05T04:59:05.208886+00:00"
     }
   ]
 }
