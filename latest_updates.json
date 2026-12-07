@@ -1,45 +1,77 @@
 {
-  "checked_at": "2026-12-06T23:42:13.039030+00:00",
+  "checked_at": "2026-12-07T04:57:40.213771+00:00",
   "new_updates": [
     {
+      "title": "Report of the Working Group on Emergency Care in India - MoRTH",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZlZGTVliOVhIMEpIbE9JY05jY3NmeFB1cVdrazF1eWlTbnNnYnRPVXBFNVBGSl92VEtSY0VsbXdOWDIwczA4cGdKSjFCcmdfTkp0LWFsWHIwQjVxdHpXY3QwQ3BSR0xDVHpkbkVSNmdrQlYwNU9XTFI0WEdaWmNGVlRfa0ppanNU?oc=5",
+      "published": "Thu, 12 Nov 2026 10:41:01 GMT",
+      "source": "MoRTH",
+      "id": "ddbc3893ce395409e47e5123c81f0a6155d97a5598ee0e0c5e159df620725e74",
+      "found_at": "2026-12-07T04:57:37.131172+00:00"
+    },
+    {
+      "title": "31~mur - MoRTH",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBObjFZVnByQ2dIUVBqemQxek1iZVhwbE9odElXSWVRZjJBQm5EUXN4VVg5a0lnYXFpYkF2SjF4ZkQ0T3VmcnFkcmFZUGJaaVdZT0o3dm9lNTJ4LUV2aS10SmdqWlpLTHhoend5eWVNR2tvVzBROHc?oc=5",
+      "published": "Thu, 12 Nov 2026 08:23:55 GMT",
+      "source": "MoRTH",
+      "id": "421a60b9d6b1e5be93b972d6abf8dd8d3e9339abdde1a4309bd300c299b94417",
+      "found_at": "2026-12-07T04:57:37.131296+00:00"
+    },
+    {
       "title": "Ministry of Road Transport & Highways, Government Of India - MoRTH",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tVXd0bmFOYW9DLXU4Zzg2RVBEV2Q2ZlBDcUtFYkhBQnE1Z3hTbVctcHpiSDNRM0xMYzF2bDdZZk9oM2xrSW9IRjlMdE9xb2Jp?oc=5",
-      "published": "Mon, 30 Sep 2019 05:12:55 GMT",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QzM1RlRiTUQ2M2tCLUZVUGNBSjZFZF9QWGxmWnRLbDdEMFMwQV8wa3F6UXFTZkdPYXlqVWdTREdVQjFHdkZESXY3YVFFZ3hmcDduUGp4NXZJY3lQMWhRdHdtdjAzbWlqVEZFbS1hWQ?oc=5",
+      "published": "Wed, 18 Sep 2019 21:10:07 GMT",
       "source": "MoRTH",
-      "id": "f70907cf8d812079ecc47ff28be25e321a8576a09d9218da0f3c742037715213",
-      "found_at": "2026-12-06T23:42:09.480069+00:00"
+      "id": "ed717a81fd9d411d4dc24045ff5ec923fe3673c533b886021d99a1e3d0511771",
+      "found_at": "2026-12-07T04:57:37.131302+00:00"
     },
     {
-      "title": "THE NATIONAL HIGHWAYS RULES, 1957 - MoRTH",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbTVDZFR4RVE1MXlvVGd6NTJqOVJOQnlhVFByRk1QTnM1a01qQzBNZ1lQSXljWXBnN0E5NGthSXVBYnJrS3pqZW1vaTZyYVk2bmNDeDVIblU3dnhxQlU1RlJab3pQdFRXUFVKaVNtaU5rRnZDYkZKNFFDY0twTXdLZlhqbFlxSmNYbUtqcDZpSQ?oc=5",
-      "published": "Thu, 12 Nov 2026 09:16:14 GMT",
-      "source": "MoRTH",
-      "id": "1d851224b103feef8e7d640f59c2f2df81f7e7b7e891654f48404bd1584a729d",
-      "found_at": "2026-12-06T23:42:09.480209+00:00"
-    },
-    {
-      "title": "-If ID6Iuly - MoRTH",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZkMwSE5IUlNmV2lpbG5VR3V5dm5KQnVWSE43VDlGOVdFZTZFQUliVm5PY3ZCR3NlMjBXTW5xODlITVI1ZGx2b2JXdmx5MkNwd3N6S0o2M0xfN2s1Q3BEVjRCeFFRdlk0Y2thcG02VWFJX2p5QldJeWFlTGUwUFc0TzZR?oc=5",
-      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "source": "MoRTH",
-      "id": "33b79bd515b1389fee9e8ba4164df545f008a8fc47986ced34e006896db41fea",
-      "found_at": "2026-12-06T23:42:09.480350+00:00"
-    },
-    {
-      "title": "BRS Book Cover.cdr - MoRTH",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQdXZoeUFoNzF1eG9MTmMyMDNCWjNRNnlzQXZtSDhxRzBHVnhBQUMyY3UwRWwtLXBER0RsbTdIVHJiZ3BTdG15M3BfVHlHMVBleGZCMVR6d2x1UmtGa2dkd1VwNG9sLXJlWXNUa3MwTmlOMjFmZ3B3OUxxWXU?oc=5",
-      "published": "Fri, 19 Jun 2026 19:49:08 GMT",
-      "source": "MoRTH",
-      "id": "27caeeb95288579de92c30b79d1134132eca777b457308e139b126b55b9949c2",
-      "found_at": "2026-12-06T23:42:09.480356+00:00"
-    },
-    {
-      "title": "Untitled - Ministry of Road Transport & Highways",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUlscTVPaWZxQ1VhVHN6TE5ORVlNMEV3dHdpdnBGWDFwYU80TDJWZHNfeExoWEFNTGthV1M1bENvTzZGYmZiSVVzaHFYU1cxcGNfWldHSEIwVnpicjVFeFBxVDNuR0NOTkhwV1Q2NTdIcWp4YkpiLVFGNHQ1b2pjSQ?oc=5",
-      "published": "Tue, 17 Nov 2026 11:51:18 GMT",
+      "title": "Ministry of Road Transport & Highways, Government Of India - Ministry of Road Transport & Highways",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXBHU3RvdXRsLUlKd3I0VkJQN3gxX25iQVhtRE4yZTZ5SUJUaGcxdDBFZTljN0FwUmhXUFcxZ2hIeExFZ0ZQdnI1S29Hekd3ZUgzUkZCMTZSb3R0RVdMNld3V0NlV0c3b0l3QXhqSlVmQTQ2RWpLaU5jS3owRGdIT2R2LVhjT1loOGJjU2g2MTNxdFZEbGVPcVhOT0k4SGo2?oc=5",
+      "published": "Wed, 25 Mar 2026 17:26:18 GMT",
       "source": "Ministry of Road Transport & Highways",
-      "id": "83af0a5cdf195c9669f53e8152be7a69bd6cb30939cd8903f73bcf433b617ae7",
-      "found_at": "2026-12-06T23:42:09.480363+00:00"
+      "id": "6ff0406be5285c0494be837eb0ee36d53ab8aedf74f24c845d84f18c22ada21e",
+      "found_at": "2026-12-07T04:57:37.131308+00:00"
+    },
+    {
+      "title": "Ministry of Road Transport & Highways, Government Of India - Ministry of Road Transport & Highways",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HSU05aFNYbDVrazZoX1gybWtTSWNMbE5hU1JnVTRub1FxaGVLSDZVUTUySDBUSEJKTFlvSnpBUEx0T0huRHF4Z3Uya25kc1hiVUJpSkV4LU1pcDd3dV9QM3ZjZUFaRFFlZHRQRg?oc=5",
+      "published": "Tue, 08 Oct 2019 03:09:24 GMT",
+      "source": "Ministry of Road Transport & Highways",
+      "id": "4f4360538ba75cc2995bc0aefd4706599d00e836cf5a816df119226f308c887c",
+      "found_at": "2026-12-07T04:57:37.131315+00:00"
+    },
+    {
+      "title": "Ministry of Road Transport & Highways, Government Of India - Ministry of Road Transport & Highways",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRE56Y2ZHZTE3Q3NkWnR3elRKNm1aOTRxeUdNQzRCOFFFQzRKSVFTalVzbkE3ZnhVcVpSSzJxbEVSU0o3NlJYaDMtMzduU2YwR0d1ek54Y1pvcVRkTHNhc1JRZU94SVRTbzhnVXJ2Vm1DUWVqMl9jbUZCWTVGSTcyTA?oc=5",
+      "published": "Sat, 07 Sep 2019 14:06:59 GMT",
+      "source": "Ministry of Road Transport & Highways",
+      "id": "d2e75a39eb96104ae79c3b27ae793749e0806de6c62be2e7a319fd4cc1ff1de8",
+      "found_at": "2026-12-07T04:57:37.131336+00:00"
+    },
+    {
+      "title": "REVIEW OF THE PERFORMANCE OF STATE ROAD TRANSPORT UNDERTAKINGS APRIL, 2015 – MARCH, 2016 - Ministry of Road Transport & Highways",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTUU2ckYtcE93TGZTYy1SU0JWZ1ZqSGVtbm5wNER1X1FmYWpCbi15S1loZjVwZW83WnlaUmFyZldGbU9PMWo1bXdIRWR4RUlybUhheWZtV2otTzF1SGFuY1VrYnFENVNWOVFnY0xOSWE5TWstSXVHdEoyYWJsWF9tS0Y3TFQzdHdD?oc=5",
+      "published": "Tue, 17 Nov 2026 07:52:27 GMT",
+      "source": "Ministry of Road Transport & Highways",
+      "id": "a1ce7351208d6c595fc5fd74037f8e7042323925d7eea593adc3412767c2a789",
+      "found_at": "2026-12-07T04:57:37.131354+00:00"
+    },
+    {
+      "title": "- MoRTH",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xYmhZcE42QUE3OFBJWkxVNVhHQ2I0TWRZNlZtRlQ5SDNNak5WNF9PeG1lRDNVZ3RPN2Y1OWZuMVZxdHoxQVE?oc=5",
+      "published": "Thu, 19 Sep 2019 11:35:07 GMT",
+      "source": "MoRTH",
+      "id": "e5977ed750a1a40a106c0939d565c1646401115238fc725d9c3ffc287a775d86",
+      "found_at": "2026-12-07T04:57:37.131364+00:00"
+    },
+    {
+      "title": "Central Motor Vehicles (First Amendment) Rules, 2023 - TaxGuru",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzFCOGd2NXpNVVpNNXBtMmVrS0V3R1MxaXJucVhTekVUVkVTSXJheW5ZVmN0cHpuZV94NDFKak4xd1h2cGVwQzNiai05NmV6SGI3ZDk2S09TSlBNaGUzRFV3SjdOajY1NzdXUWwtNTZaRFE0WWxuS2hIUFU2cnI1SS1lQXhSUldpeUNDY1VTd2o?oc=5",
+      "published": "Mon, 16 Jan 2023 08:00:00 GMT",
+      "source": "TaxGuru",
+      "id": "bda07e059a8b4369056c990042bb308235a62f844bc9afa56662c4f75e80e845",
+      "found_at": "2026-12-07T04:57:37.915705+00:00"
     }
   ]
 }
